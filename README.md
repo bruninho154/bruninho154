@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Bruno Miranda 👋
 
-<!--
-**bruninho154/bruninho154** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas (Senac RJ), em busca de estágio.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projetos em destaque
+- [Nome do projeto](link): o que faz e quais tecnologias usa
+
+## 📫 Contato
+[LinkedIn](https://linkedin.com/in/bruno-miranda-583721356) · bm2005br@gmail.com
